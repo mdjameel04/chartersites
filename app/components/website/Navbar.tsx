@@ -26,7 +26,7 @@ function Navbar() {
  const closeMenu = ()=>setMobileOpen(false)
  
   return (
-    <header className=" fixed inset-0 top-0 z-50 w-full px-4 pt-3 sm:px-6">
+    <header className="  absolute inset-x-0 top-0 z-50 w-full px-4 pt-3 sm:px-6">
       <nav className="relative mx-auto flex items-center justify-between h-[68px] w-full max-w-[1680px] rounded-2xl border border-transparent bg-transparent px-2 sm:px-4 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:px-8 ">
         {/* logo */}
         <Link
@@ -61,8 +61,8 @@ function Navbar() {
                 <Link
                   href={item.href}
                   aria-current={isActive ? "true" : undefined}
-                  className={`relative inline-block py-5 text-[15px] font-semibold transition-colors hover:text-[#1A7FA8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1A7FA8] ${
-                    isActive ? "text-[#0B2338]" : "text-[#3D5566]"
+                  className={`relative inline-block py-5 text-[16px] font-semibold transition-colors hover:text-[#1A7FA8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1A7FA8] ${
+                    isActive ? "text-sunset" : "text-white"
                   }`}
                 >
                   {item.label}
